@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Build and reverse-engineering artifacts
+build/
+dist/
+extracted/
+inspect_pe.py
+*.spec.bak
+
+# Large binaries (rebuild locally with PyInstaller)
+*.exe
+*.rar
+*.zip
+!src/assets/**
+
+.DS_Store
+Thumbs.db
